@@ -1,0 +1,11 @@
+C:\Users\ygvar>ssh -l admin 10.0.0.62 -oKexAlgorithms=+diffie-hellman-group14-sha1 -oHostKeyAlgorithms=+ssh-rsa -oMacs=+hmac-sha1
+The authenticity of host '10.0.0.62 (10.0.0.62)' can't be established.
+RSA key fingerprint is SHA256:m0644DAimJEV6WS1/gupqFzEzg82SlHIqdVoofMOK7M.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '10.0.0.62' (RSA) to the list of known hosts.
+(admin@10.0.0.62) Password:
+
+R1>en
+Password:
+R1#

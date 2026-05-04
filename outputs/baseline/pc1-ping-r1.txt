@@ -1,0 +1,7 @@
+C:\Users\ygvar>ping 10.0.0.62
+
+Pinging 10.0.0.62 with 32 bytes of data:
+Reply from 10.0.0.62: bytes=32 time<1ms TTL=255
+Reply from 10.0.0.62: bytes=32 time<1ms TTL=255
+Reply from 10.0.0.62: bytes=32 time<1ms TTL=255
+Reply from 10.0.0.62: bytes=32 time<1ms TTL=255

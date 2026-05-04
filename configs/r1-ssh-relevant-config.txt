@@ -1,0 +1,19 @@
+aaa new-model
+!
+aaa authentication login default local
+!
+ip domain name example.com
+!
+username admin secret 5 [REDACTED]
+!
+ip ssh version 2
+!
+access-list 1 permit 10.0.0.1
+!
+line vty 0 4
+ access-class 1 in
+ exec-timeout 30 0
+ transport input ssh
+!
+line vty 5 15
+ transport input none

@@ -1,0 +1,8 @@
+C:\Users\ygvar>ssh -l admin 10.0.0.62
+Unable to negotiate with 10.0.0.62 port 22: no matching key exchange method found. Their offer: diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1
+
+C:\Users\ygvar>ssh -l admin 10.0.0.62 -oKexAlgorithms=+diffie-hellman-group14-sha1
+Unable to negotiate with 10.0.0.62 port 22: no matching host key type found. Their offer: ssh-rsa
+
+C:\Users\ygvar>ssh -l admin 10.0.0.62 -oKexAlgorithms=+diffie-hellman-group14-sha1 -oHostKeyAlgorithms=+ssh-rsa
+Unable to negotiate with 10.0.0.62 port 22: no matching MAC found. Their offer: hmac-sha1,hmac-sha1-96

@@ -1,0 +1,7 @@
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::582:2b5c:574b:f7e8%8
+   IPv4 Address. . . . . . . . . . . : 10.0.0.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.192
+   Default Gateway . . . . . . . . . : 10.0.0.62
